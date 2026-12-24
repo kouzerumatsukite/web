@@ -1,0 +1,290 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3600" height="2180" viewBox="0 0 3600 2180"><defs>
+<marker id="ar-green" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#6de0b4"/></marker>
+<marker id="ar-blue" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#8bbaff"/></marker>
+<marker id="ar-amber" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#ffcb7a"/></marker>
+<marker id="ar-gray" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#92a4bb"/></marker>
+<marker id="ar-purple" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#d2abff"/></marker>
+<marker id="ar-red" markerWidth="8" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#ff9094"/></marker>
+</defs><rect width="100%" height="100%" fill="#0d1522"/>
+<text x="45" y="63" font-family="DejaVu Sans" font-weight="700" font-size="42" fill="#f1f6fb">MINESPCLONE  /  DAILY GIT LINEAGE</text>
+<text x="48" y="105" font-family="DejaVu Sans" font-weight="400" font-size="27" fill="#a5bdd5">24 Dec 2026 · 23:50 WITA  •  V64dv → V64ex  •  37 first-parent commits · 19 merged PRs</text>
+<text x="48" y="146" font-family="DejaVu Sans" font-weight="400" font-size="21" fill="#91a8c1">Actual Git ancestry + PR integration status  |  Selected branch history, not a cumulative poster</text>
+<rect x="48" y="170" width="27" height="24" rx="5" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="88" y="190" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#6de0b4">Merged</text>
+<rect x="618" y="170" width="27" height="24" rx="5" fill="#462b31" stroke="#ff9094" stroke-width="2"/>
+<text x="658" y="190" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#ff9094">Closed, unmerged</text>
+<rect x="1188" y="170" width="27" height="24" rx="5" fill="#24394f" stroke="#8bbaff" stroke-width="2"/>
+<text x="1228" y="190" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#8bbaff">Open draft</text>
+<rect x="1758" y="170" width="27" height="24" rx="5" fill="#40382d" stroke="#ffcb7a" stroke-width="2"/>
+<text x="1798" y="190" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#ffcb7a">Research / unmerged</text>
+<rect x="2328" y="170" width="27" height="24" rx="5" fill="#24323e" stroke="#92a4bb" stroke-width="2"/>
+<text x="2368" y="190" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#92a4bb">Prior anchor / paused</text>
+<rect x="2898" y="170" width="27" height="24" rx="5" fill="#322944" stroke="#d2abff" stroke-width="2"/>
+<text x="2938" y="190" font-family="DejaVu Sans" font-weight="700" font-size="22" fill="#d2abff">Proposal / model</text>
+<rect x="40" y="224" width="1150" height="1270" rx="22" fill="#111e2e" stroke="#2e465c" stroke-width="2"/>
+<text x="58" y="263" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#b8cae0">01 · OVERNIGHT / HARDWARE</text>
+<text x="60" y="293" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#92b4a6">FIRST-PARENT MAIN</text>
+<text x="695" y="293" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#a6b9cd">BRANCH HEAD / VERIFIED FORK</text>
+<rect x="60" y="308" width="560" height="44" rx="9" fill="#24323e" stroke="#92a4bb" stroke-width="2"/>
+<text x="75" y="337" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#d4e1ee">V64dv · a8be534 · 23 Dec anchor</text>
+<polyline points="340,352 340,365" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="60" y="365" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="76" y="394" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #182 · c01c088  MERGE</text>
+<text x="76" y="424" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">R64 storage evidence</text>
+<text x="76" y="450" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">01:26 · benchmarks &amp; experimental candidates</text>
+<text x="76" y="476" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">No separate version bump at this merge</text>
+<rect x="690" y="375" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="705" y="404" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork a8be534  ·  head 93ede4c</text>
+<text x="705" y="433" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="705" y="459" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Actual second parent</text>
+<polyline points="690,427 620,427" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<polyline points="340,489 340,519" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="60" y="519" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="76" y="548" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #180 · 74a8717  MERGE</text>
+<text x="76" y="578" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">30 B cuboid research docs</text>
+<text x="76" y="604" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">01:27 · V64ds fork; documentation only</text>
+<text x="76" y="630" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">No separate version bump at this merge</text>
+<rect x="690" y="529" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="705" y="558" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 695ea76  ·  head ed23d79</text>
+<text x="705" y="587" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="705" y="613" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Actual second parent</text>
+<polyline points="690,581 620,581" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<polyline points="340,643 340,673" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="60" y="673" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="76" y="702" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #183 · 5e8beb2  MERGE</text>
+<text x="76" y="732" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Bare-metal 80 MHz flash fix</text>
+<text x="76" y="758" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">01:27 · IO_MUX SPI0 clock bit</text>
+<text x="76" y="784" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ef f4eb19b → V64eh d2e5e7e</text>
+<rect x="690" y="683" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="705" y="712" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork a8be534  ·  head 770359c</text>
+<text x="705" y="741" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="705" y="767" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Actual second parent</text>
+<polyline points="690,735 620,735" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<polyline points="340,797 340,827" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="60" y="827" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="76" y="856" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #184 · cdc8bd0  MERGE</text>
+<text x="76" y="886" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">TFT menu title fix</text>
+<text x="76" y="912" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">01:47 · prevent clipped version letter</text>
+<text x="76" y="938" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ei 44ff2e0</text>
+<rect x="690" y="837" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="705" y="866" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork a8be534  ·  head d172f1a</text>
+<text x="705" y="895" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="705" y="921" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Actual second parent</text>
+<polyline points="690,889 620,889" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<polyline points="340,951 340,981" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="60" y="981" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="76" y="1010" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #185 · 4e620d3  SQUASH</text>
+<text x="76" y="1040" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">TFT HSPI clock initialization</text>
+<text x="76" y="1066" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">03:00 · physical board confirmed (both targets)</text>
+<text x="76" y="1092" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ej 3a88b98</text>
+<rect x="690" y="991" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="705" y="1020" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 44ff2e0  ·  head a755500</text>
+<text x="705" y="1049" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="705" y="1075" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="690,1043 620,1043" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="340,1105 340,1135" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="60" y="1135" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="76" y="1164" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #186 · f3c8c02  SQUASH</text>
+<text x="76" y="1194" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Restore GPIO3 UART RX</text>
+<text x="76" y="1220" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">03:45 · display-detection pin handoff</text>
+<text x="76" y="1246" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ek 51e8393</text>
+<rect x="690" y="1145" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="705" y="1174" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 3a88b98  ·  head 3062863</text>
+<text x="705" y="1203" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="705" y="1229" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="690,1197 620,1197" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="340,1259 340,1289" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="60" y="1289" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="76" y="1318" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #187 · f902e2a  SQUASH</text>
+<text x="76" y="1348" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Guard RX restore on hardware only</text>
+<text x="76" y="1374" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">05:54 · host / WASM repair</text>
+<text x="76" y="1400" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64el 10fb972</text>
+<rect x="690" y="1299" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="705" y="1328" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 51e8393  ·  head 37f65d9</text>
+<text x="705" y="1357" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="705" y="1383" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="690,1351 620,1351" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<text x="60" y="1470" font-family="DejaVu Sans" font-weight="700" font-size="23" fill="#6de0b4">Continue → 02  V64el</text>
+<rect x="1230" y="224" width="1150" height="1270" rx="22" fill="#111e2e" stroke="#2e465c" stroke-width="2"/>
+<text x="1248" y="263" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#b8cae0">02 · SOURCE REFACTOR</text>
+<text x="1250" y="293" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#92b4a6">FIRST-PARENT MAIN</text>
+<text x="1885" y="293" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#a6b9cd">BRANCH HEAD / VERIFIED FORK</text>
+<rect x="1250" y="308" width="560" height="44" rx="9" fill="#24323e" stroke="#92a4bb" stroke-width="2"/>
+<text x="1265" y="337" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#d4e1ee">V64el · 10fb972 · continues from 01</text>
+<polyline points="1530,352 1530,365" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="1250" y="365" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1266" y="394" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #188 · 36b9721  MERGE</text>
+<text x="1266" y="424" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 3 · move firmware into src/</text>
+<text x="1266" y="450" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">13:21 · source organization (pure move)</text>
+<text x="1266" y="476" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64em 2d15e5a</text>
+<rect x="1880" y="375" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1895" y="404" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 10fb972  ·  head 59f61ec</text>
+<text x="1895" y="433" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="1895" y="459" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Actual second parent</text>
+<polyline points="1880,427 1810,427" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<polyline points="1530,489 1530,519" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="1250" y="519" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1266" y="548" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #189 · df2670b  SQUASH</text>
+<text x="1266" y="578" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 4 · OLED 2-bit core split</text>
+<text x="1266" y="604" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">14:01 · encoder / stream / settings / rows</text>
+<text x="1266" y="630" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64en af02327</text>
+<rect x="1880" y="529" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1895" y="558" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 36b9721  ·  head 11468d9</text>
+<text x="1895" y="587" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="1895" y="613" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="1880,581 1810,581" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="1530,643 1530,673" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="1250" y="673" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1266" y="702" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #190 · 1f296d2  SQUASH</text>
+<text x="1266" y="732" font-family="DejaVu Sans" font-weight="700" font-size="24" fill="#f0f7fa">Phase 4 · device OLED implementation</text>
+<text x="1266" y="758" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">14:24 · grey SPI / I²S / session / demo</text>
+<text x="1266" y="784" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64eo 77c08e8</text>
+<rect x="1880" y="683" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1895" y="712" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork af02327  ·  head e0c9912</text>
+<text x="1895" y="741" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="1895" y="767" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="1880,735 1810,735" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="1530,797 1530,827" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="1250" y="827" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1266" y="856" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #191 · 2c44233  SQUASH</text>
+<text x="1266" y="886" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 4 · renderer header split</text>
+<text x="1266" y="912" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">14:33 · atlas / sky / palette / 3 renderers</text>
+<text x="1266" y="938" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ep d9ed326</text>
+<rect x="1880" y="837" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1895" y="866" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 77c08e8  ·  head a4a7295</text>
+<text x="1895" y="895" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="1895" y="921" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="1880,889 1810,889" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="1530,951 1530,981" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="1250" y="981" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1266" y="1010" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #192 · 50242ed  SQUASH</text>
+<text x="1266" y="1040" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 4 · world header split</text>
+<text x="1266" y="1066" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">15:15 · six world parts (pure move)</text>
+<text x="1266" y="1092" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64eq 6feda63</text>
+<rect x="1880" y="991" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1895" y="1020" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork d9ed326  ·  head b58d858</text>
+<text x="1895" y="1049" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="1895" y="1075" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="1880,1043 1810,1043" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="1530,1105 1530,1135" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="1250" y="1135" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1266" y="1164" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #193 · e6bc780  MERGE</text>
+<text x="1266" y="1194" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 4 · device UI split</text>
+<text x="1266" y="1220" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">16:30 · menu parts</text>
+<text x="1266" y="1246" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64er 6dc51fe</text>
+<rect x="1880" y="1145" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1895" y="1174" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 6feda63  ·  head c35afd5</text>
+<text x="1895" y="1203" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="1895" y="1229" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Actual second parent</text>
+<polyline points="1880,1197 1810,1197" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<text x="1250" y="1470" font-family="DejaVu Sans" font-weight="700" font-size="23" fill="#6de0b4">Continue → 03  V64er</text>
+<rect x="2420" y="224" width="1150" height="1270" rx="22" fill="#111e2e" stroke="#2e465c" stroke-width="2"/>
+<text x="2438" y="263" font-family="DejaVu Sans" font-weight="700" font-size="29" fill="#b8cae0">03 · EVENING / COMMENT CLEANUP</text>
+<text x="2440" y="293" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#92b4a6">FIRST-PARENT MAIN</text>
+<text x="3075" y="293" font-family="DejaVu Sans" font-weight="700" font-size="19" fill="#a6b9cd">BRANCH HEAD / VERIFIED FORK</text>
+<rect x="2440" y="308" width="560" height="44" rx="9" fill="#24323e" stroke="#92a4bb" stroke-width="2"/>
+<text x="2455" y="337" font-family="DejaVu Sans" font-weight="700" font-size="20" fill="#d4e1ee">V64er · 6dc51fe · continues from 02</text>
+<polyline points="2720,352 2720,365" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="2440" y="365" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="2456" y="394" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #194 · 4255b48  SQUASH</text>
+<text x="2456" y="424" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 6 · OLED comments</text>
+<text x="2456" y="450" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">22:54 · version-tag cleanup</text>
+<text x="2456" y="476" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64es 4ce8d14</text>
+<rect x="3070" y="375" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="3085" y="404" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 6dc51fe  ·  head be0c7d6</text>
+<text x="3085" y="433" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="3085" y="459" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="3070,427 3000,427" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="2720,489 2720,519" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="2440" y="519" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="2456" y="548" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #196 · efdeb1f  SQUASH</text>
+<text x="2456" y="578" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 6 · world comments</text>
+<text x="2456" y="604" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">22:55 · version-tag cleanup</text>
+<text x="2456" y="630" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64et c77a6e9</text>
+<rect x="3070" y="529" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="3085" y="558" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 6dc51fe  ·  head 98542aa</text>
+<text x="3085" y="587" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="3085" y="613" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="3070,581 3000,581" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="2720,643 2720,673" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="2440" y="673" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="2456" y="702" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #197 · bdc175e  SQUASH</text>
+<text x="2456" y="732" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 6 · renderer comments</text>
+<text x="2456" y="758" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">22:56 · version-tag cleanup</text>
+<text x="2456" y="784" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64eu b28d393</text>
+<rect x="3070" y="683" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="3085" y="712" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 6dc51fe  ·  head 47b14a8</text>
+<text x="3085" y="741" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="3085" y="767" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="3070,735 3000,735" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="2720,797 2720,827" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="2440" y="827" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="2456" y="856" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #198 · 701200f  SQUASH</text>
+<text x="2456" y="886" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 6 · core comments</text>
+<text x="2456" y="912" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">22:58 · version-tag cleanup</text>
+<text x="2456" y="938" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ev ac86076</text>
+<rect x="3070" y="837" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="3085" y="866" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 6dc51fe  ·  head 8e9f402</text>
+<text x="3085" y="895" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="3085" y="921" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="3070,889 3000,889" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="2720,951 2720,981" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="2440" y="981" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="2456" y="1010" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #199 · 3745a7c  SQUASH</text>
+<text x="2456" y="1040" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 6 · UI comments</text>
+<text x="2456" y="1066" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">23:05 · version-tag cleanup</text>
+<text x="2456" y="1092" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ew b0b4a55</text>
+<rect x="3070" y="991" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="3085" y="1020" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 6dc51fe  ·  head dd9e3cc</text>
+<text x="3085" y="1049" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="3085" y="1075" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="3070,1043 3000,1043" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<polyline points="2720,1105 2720,1135" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" marker-end="url(#ar-green)"/>
+<rect x="2440" y="1135" width="560" height="124" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="2456" y="1164" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#6de0b4">PR #195 · 700dad5  SQUASH</text>
+<text x="2456" y="1194" font-family="DejaVu Sans" font-weight="700" font-size="26" fill="#f0f7fa">Phase 6 · app, log, net, USB</text>
+<text x="2456" y="1220" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#e5eef7">23:07 · shared rules &amp; documentation</text>
+<text x="2456" y="1246" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#a6e0c7">V64ex 6bc8407</text>
+<rect x="3070" y="1145" width="476" height="104" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="3085" y="1174" font-family="DejaVu Sans" font-weight="700" font-size="21" fill="#d5e6f0">Fork 6dc51fe  ·  head 654093f</text>
+<text x="3085" y="1203" font-family="DejaVu Sans" font-weight="400" font-size="17" fill="#e5eef7">Verified merge-base against pre-merge main</text>
+<text x="3085" y="1229" font-family="DejaVu Sans" font-weight="400" font-size="18" fill="#6de0b4">Squash integration ≠ parent link</text>
+<polyline points="3070,1197 3000,1197" stroke="#6de0b4" stroke-width="3" fill="none" stroke-linejoin="round" stroke-dasharray="3 8" marker-end="url(#ar-green)"/>
+<text x="2440" y="1470" font-family="DejaVu Sans" font-weight="700" font-size="23" fill="#6de0b4">CURRENT MAIN  •  V64ex  6bc8407</text>
+<text x="48" y="1544" font-family="DejaVu Sans" font-weight="700" font-size="28" fill="#b6cbe1">RESEARCH BRANCHES / STATUS CHANGES</text>
+<rect x="40" y="1568" width="1150" height="170" rx="14" fill="#24394f" stroke="#8bbaff" stroke-width="2"/>
+<text x="58" y="1603" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#8bbaff">PR #136 · OPEN DRAFT</text>
+<text x="58" y="1640" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">V64cx 1ffbe7d → ce33b1f  | visibility-certified distant inline/binary</text>
+<text x="58" y="1669" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">No merge; historical research branch. Branch commits omitted.</text>
+<text x="58" y="1698" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">PR #138 forked from it — see the adjacent red card.</text>
+<rect x="1230" y="1568" width="1150" height="170" rx="14" fill="#462b31" stroke="#ff9094" stroke-width="2"/>
+<text x="1248" y="1603" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#ff9094">PR #138 · CLOSED WITHOUT MERGE</text>
+<text x="1248" y="1640" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">ce33b1f (#136 head) → 2018f5d | selective visibility restore</text>
+<text x="1248" y="1669" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Closed 24 Dec at 13:12 WITA; not integrated into main.</text>
+<text x="1248" y="1698" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">GitHub closed-unmerged status verified; no invented merge edge.</text>
+<rect x="2420" y="1568" width="1140" height="170" rx="14" fill="#40382d" stroke="#ffcb7a" stroke-width="2"/>
+<text x="2438" y="1603" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#ffcb7a">PR #178 · OPEN RESEARCH DRAFT</text>
+<text x="2438" y="1640" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">V64ds 695ea76 → 38ee3d3 | retained R55 write handles</text>
+<text x="2438" y="1669" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">ESPemu 96 edits: 6.10 → 5.60 s, +440 B retained heap.</text>
+<text x="2438" y="1698" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">42 emulator power cuts passed; no production merge.</text>
+<text x="48" y="1788" font-family="DejaVu Sans" font-weight="700" font-size="28" fill="#b6cbe1">EVIDENCE / WHAT THIS DAY CHANGED</text>
+<rect x="40" y="1812" width="1150" height="235" rx="14" fill="#322944" stroke="#d2abff" stroke-width="2"/>
+<text x="58" y="1847" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#d2abff">Storage: research ≠ production</text>
+<text x="58" y="1884" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">#182 experimental candidates &amp; benchmark archive merged.</text>
+<text x="58" y="1913" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">R55 remains the production format; code history is preserved.</text>
+<text x="58" y="1942" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">#180 documents the 30 B cuboid concept, not a live renderer.</text>
+<text x="58" y="1971" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Read-only lineage: no new benchmark was run for this chart.</text>
+<rect x="1230" y="1812" width="1150" height="235" rx="14" fill="#163b36" stroke="#6de0b4" stroke-width="2"/>
+<text x="1248" y="1847" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#6de0b4">Board and build evidence</text>
+<text x="1248" y="1884" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">#185: owner reported real TFT working on both bare-metal targets.</text>
+<text x="1248" y="1913" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Earlier clean HSPI 40 MHz probe worked; final init fix merged.</text>
+<text x="1248" y="1942" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Latest #195 push: Windows executables + version bump green.</text>
+<text x="1248" y="1971" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">No new physical-board validation for header/comment refactors.</text>
+<rect x="2420" y="1812" width="1140" height="235" rx="14" fill="#24323e" stroke="#92a4bb" stroke-width="2"/>
+<text x="2438" y="1847" font-family="DejaVu Sans" font-weight="700" font-size="25" fill="#92a4bb">Legend / graph interpretation</text>
+<text x="2438" y="1884" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Solid main arrows = selected consecutive first-parent groups.</text>
+<text x="2438" y="1913" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Solid horizontal arrows = actual Git merge second parent.</text>
+<text x="2438" y="1942" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Dotted horizontal arrows = squash PR transfer, not ancestry.</text>
+<text x="2438" y="1971" font-family="DejaVu Sans" font-weight="400" font-size="20" fill="#e5eef7">Fork labels = verified merge-base; branch internals omitted.</text>
+<text x="48" y="2136" font-family="DejaVu Sans" font-weight="400" font-size="19" fill="#91a8c1">Source: public Minespclone Git parent graph &amp; PR metadata  ·  24 Dec 2026  ·  CutieDot  ·  Daily record, anchored at the preceding snapshot</text>
+</svg>
